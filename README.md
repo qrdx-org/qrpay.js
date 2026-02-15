@@ -1,0 +1,2 @@
+# qrpay.js
+window.qrpay
